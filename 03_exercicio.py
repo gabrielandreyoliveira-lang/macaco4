@@ -1,0 +1,1 @@
+print(f"{ano} Competição de Programação da Start")
